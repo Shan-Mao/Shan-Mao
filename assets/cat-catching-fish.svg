@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" role="img" aria-labelledby="title desc">
+  <title id="title">A fluffy grey cat catching a little fish</title>
+  <desc id="desc">A blue-eyed grey cat with a large fluffy tail reaches into a little pond and catches a tiny fish.</desc>
+  <defs>
+    <linearGradient id="fur" x2="0" y2="1"><stop stop-color="#aaa5b7"/><stop offset="1" stop-color="#777487"/></linearGradient>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#b9e5e9" stop-opacity=".8"/><stop offset="1" stop-color="#7fc4d0" stop-opacity=".45"/></linearGradient>
+  </defs>
+  <!-- ground and tiny pond -->
+  <path d="M12 218 Q100 208 190 218 T468 216" fill="none" stroke="#d9c9c6" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="354" cy="215" rx="105" ry="25" fill="url(#water)" stroke="#8fcbd2" stroke-width="2"/>
+  <path d="M275 214q18-7 36 0t36 0m19 7q16-6 32 0t31 0" fill="none" stroke="#e9ffff" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <!-- fluffy, thick tail -->
+  <g>
+    <path d="M116 178 C42 183 31 129 52 82 C68 47 111 43 133 69 C153 92 131 113 108 111 C88 109 81 91 91 78 C60 90 59 126 83 144 C101 157 128 150 145 140Z" fill="url(#fur)" stroke="#625f70" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M63 94q12-22 34-23M56 120q9 26 32 30" fill="none" stroke="#d5d0dc" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  </g>
+  <!-- body -->
+  <path d="M111 178 C111 139 145 116 203 121 C248 125 273 159 267 199 Q263 218 236 219 L132 219 Q108 211 111 178Z" fill="url(#fur)" stroke="#625f70" stroke-width="4"/>
+  <path d="M144 191q35 18 73 0" fill="none" stroke="#d8d4df" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+  <!-- head -->
+  <path d="M132 145 L124 91 Q122 73 143 83 L166 99 Q194 88 220 101 L246 83 Q263 75 261 96 L256 145 Q248 184 196 188 Q146 185 132 145Z" fill="url(#fur)" stroke="#625f70" stroke-width="4" stroke-linejoin="round"/>
+  <!-- muzzle and cheeks -->
+  <path d="M160 153q14-17 30-3q13-14 29 1q-3 25-29 25q-25 0-30-23Z" fill="#eeeaf0"/>
+  <ellipse cx="155" cy="153" rx="10" ry="5" fill="#eaa5b2" opacity=".8"/>
+  <ellipse cx="230" cy="153" rx="10" ry="5" fill="#eaa5b2" opacity=".8"/>
+  <!-- eyes -->
+  <ellipse cx="166" cy="132" rx="9" ry="12" fill="#7fc2e8" stroke="#45475b" stroke-width="2"/>
+  <ellipse cx="222" cy="132" rx="9" ry="12" fill="#7fc2e8" stroke="#45475b" stroke-width="2"/>
+  <ellipse cx="168" cy="133" rx="3" ry="7" fill="#293044"/><ellipse cx="224" cy="133" rx="3" ry="7" fill="#293044"/>
+  <circle cx="169" cy="128" r="2.5" fill="white"/><circle cx="225" cy="128" r="2.5" fill="white"/>
+  <path d="M190 153l5 4 5-4q-5-5-10 0Z" fill="#d88f9f"/>
+  <path d="M195 158q-4 7-10 2m10-2q4 7 10 2" fill="none" stroke="#625f70" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M147 151l-24-4m25 10-24 4m105-10 24-4m-24 10 24 4" stroke="#eeeaf0" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- reaching paw: animated down and forward -->
+  <g id="paw">
+    <path d="M225 177 Q252 177 276 191 Q288 199 280 210 Q273 220 258 212 L225 199Z" fill="#e9e5ec" stroke="#625f70" stroke-width="3"/>
+    <path d="M265 207q5 7 11 1m-22 1q5 7 11 2" fill="none" stroke="#c2bdcb" stroke-width="2" stroke-linecap="round"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;12 9;24 3;12 9;0 0" keyTimes="0;.25;.5;.75;1" dur="3.2s" repeatCount="indefinite"/>
+  </g>
+  <!-- back paws -->
+  <path d="M133 203q-2 15 15 15h18q10-3 4-13l-12-8Z" fill="#e9e5ec" stroke="#625f70" stroke-width="3"/>
+  <path d="M205 205q-2 14 14 14h17q10-3 4-13l-12-8Z" fill="#e9e5ec" stroke="#625f70" stroke-width="3"/>
+  <!-- fish, bobbing then briefly caught -->
+  <g id="fish" transform="translate(0 0)">
+    <g>
+      <path d="M326 197q18-18 39 0q-20 19-39 0Z" fill="#f2a66e" stroke="#9c695d" stroke-width="2.5"/>
+      <path d="M329 197l-13-10v20Z" fill="#f2a66e" stroke="#9c695d" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="357" cy="194" r="2.6" fill="#443d4b"/>
+      <path d="M342 187q7 9 0 18" fill="none" stroke="#ffd6a7" stroke-width="2"/>
+      <animateTransform attributeName="transform" type="rotate" values="0 344 197;8 344 197;-7 344 197;0 344 197" dur=".8s" repeatCount="indefinite"/>
+    </g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0; -43 -4; -43 -4;0 0" keyTimes="0;.18;.35;.55;.72;1" dur="3.2s" repeatCount="indefinite"/>
+  </g>
+  <!-- little splash when paw reaches -->
+  <g fill="none" stroke="#75bdca" stroke-width="2.5" stroke-linecap="round">
+    <path d="M300 181q-8-9-2-17"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.3;.42;.6;1" dur="3.2s" repeatCount="indefinite"/></path>
+    <path d="M311 183q7-10 2-17"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.3;.42;.6;1" dur="3.2s" repeatCount="indefinite"/></path>
+  </g>
+  <path d="M285 225q18 6 34 0" fill="none" stroke="#8fcbd2" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+</svg>
