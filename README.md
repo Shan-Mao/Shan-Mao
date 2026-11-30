@@ -1,3 +1,11 @@
+<p align="center">
+  <img
+    src="./assets/cat-catching-fish.svg"
+    width="420"
+    alt="My cat catching a fish"
+  />
+</p>
+
 <table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0; padding: 0;">
   <tr>
     <td width="35%" align="center" valign="middle">
